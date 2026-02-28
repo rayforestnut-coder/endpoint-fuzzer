@@ -1,0 +1,24 @@
+{
+  "name": "endpoint-fuzzer",
+  "version": "1.0.0",
+  "description": "DAST security fuzzer for REST APIs. Sends attack payloads to running HTTP endpoints and detects vulnerabilities from responses.",
+  "main": "lib/index.js",
+  "bin": {
+    "endpoint-fuzzer": "./bin/endpoint-fuzzer.js"
+  },
+  "scripts": {
+    "test": "node test/test.js",
+    "fuzz": "node bin/endpoint-fuzzer.js"
+  },
+  "keywords": [
+    "security",
+    "dast",
+    "fuzzer",
+    "penetration-testing",
+    "rest-api",
+    "express",
+    "vulnerability-scanner"
+  ],
+  "author": "rayforestnut-coder",
+  "license": "MIT"
+}
